@@ -1,4 +1,4 @@
 NotaExpress;0.1
 PrintFinder;1.5
 UneCheck;3.1
-IMPORTADOR;5.5.1
+IMPORTADOR;5.5.2
