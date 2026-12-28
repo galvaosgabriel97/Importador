@@ -1,5 +1,5 @@
 NotaExpress;0.2
 PrintFinder;1.5.3
 UneCheck;3.3
-HOME;0.6
+HOME;0.6.1
 Onvio;0.8.1
